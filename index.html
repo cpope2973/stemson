@@ -143,6 +143,25 @@
   .platforms .chip{border:1px solid var(--line-dark);padding:8px 14px;font-size:14px}
   .platforms .chip.lead{border-color:var(--brass);color:var(--brass-light)}
 
+
+  /* ---------- Offers: Sounding leads ---------- */
+  .ladder{grid-template-columns:1fr}
+  .offer.entry{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:46px 46px 42px}
+  .offer.entry:hover{transform:none}
+  .entry-main{display:flex;flex-direction:column}
+  .entry-main h3{font-size:36px}
+  .entry-main p{font-size:17px;max-width:440px}
+  .entry-detail{display:flex;flex-direction:column}
+  .entry-detail ul{margin-top:0}
+  .next-label{margin:64px 0 26px;display:flex;align-items:center;gap:18px}
+  .next-label::after{content:"";flex:1;height:1px;background:var(--line-dark)}
+  .next-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .offer.compact{padding:30px 32px 28px}
+  .offer.compact h3{font-size:25px}
+  .offer.compact .what{font-size:16.5px;margin-bottom:12px}
+  .offer.compact .foot{padding-top:18px}
+  @media (max-width:980px){.offer.entry{grid-template-columns:1fr;gap:28px;padding:38px 28px 32px}.next-grid{grid-template-columns:1fr}}
+
   /* ---------- Why us ---------- */
   .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
   .pillar{border-top:2px solid var(--navy);padding-top:26px}
@@ -376,7 +395,6 @@
         <li><a href="#offers">How we help</a></li>
         <li><a href="#why">Why Stemson</a></li>
         <li><a href="#people">People</a></li>
-        <li><a href="giving-back.html">Giving back</a></li>
         <li><a class="btn btn-brass" href="#contact">Book a Sounding</a></li>
       </ul>
     </nav>
@@ -433,9 +451,9 @@
       </div>
     </div>
     <div class="hero-foot">
-      <div><strong>We've sat in the chair.</strong><span>Senior people who've led and owned the change we advise on.</span></div>
-      <div><strong>Fix it, don't replace it.</strong><span>Rip-and-replace just moves the problem to a new logo.</span></div>
-      <div><strong>Outcomes, not technology.</strong><span>Adoption, ownership and an operating model that lasts.</span></div>
+      <div><strong>4× ServiceNow platform owner</strong><span>We've run these platforms as the customer, not just advised on them.</span></div>
+      <div><strong>20 years at enterprise level</strong><span>Product, delivery and customer success, on both sides of the table.</span></div>
+      <div><strong>A clear answer in under two weeks</strong><span>Fixed fee, with a recommendation you can take to the board.</span></div>
     </div>
   </div>
 </section>
@@ -541,30 +559,34 @@
     <div class="ladder reveal">
       <article class="offer entry">
         <span class="badge">Where most clients start</span>
-        <div class="tile"><svg><use href="#i-sounding"/></svg></div>
-        <span class="step">Diagnose</span>
-        <h3>Stemson Sounding</h3>
-        <div class="what">Transformation health check</div>
-        <p>In under two weeks we tell you why the value isn't landing, and what to change first.</p>
-        <ul><li><strong>Phase 1 · Discover (2–3 days):</strong> interviews and evidence across people, operating model and technology</li><li><strong>Phase 2 · Readout (1 week):</strong> executive report and readout with your key stakeholders</li><li>A clear recommendation that sets the next steps. Fixed fee.</li></ul>
-        <div class="foot">Deepest on ServiceNow. The same health check works on ERP, CRM and HCM.</div>
+        <div class="entry-main">
+          <div class="tile"><svg><use href="#i-sounding"/></svg></div>
+          <span class="step">Diagnose</span>
+          <h3>Stemson Sounding</h3>
+          <div class="what">Transformation health check</div>
+          <p>In under two weeks we tell you why the value isn't landing, and what to change first.</p>
+          <a class="btn btn-brass" href="#contact" style="margin-top:28px;align-self:flex-start">Book a Sounding <span class="arrow">→</span></a>
+        </div>
+        <div class="entry-detail">
+          <ul><li><strong>Phase 1 · Discover (2–3 days):</strong> interviews and evidence across people, operating model and technology</li><li><strong>Phase 2 · Readout (1 week):</strong> executive report and readout with your key stakeholders</li><li>A clear recommendation that sets the next steps. Fixed fee.</li></ul>
+          <div class="foot">Deepest on ServiceNow. The same health check works on ERP, CRM and HCM.</div>
+        </div>
       </article>
-      <article class="offer">
-        <div class="tile"><svg><use href="#i-helm"/></svg></div>
+    </div>
+    <div class="next-label reveal"><span class="eyebrow">Where it goes next</span></div>
+    <div class="next-grid reveal">
+      <article class="offer compact">
         <span class="step">Advise</span>
         <h3>Stemson Helm</h3>
         <div class="what">Monthly advisory retainer</div>
-        <p>A senior advisor to the CEO, CIO and leadership team, from people who've made the same calls under the same pressure.</p>
-        <ul><li>Monthly cadence with your leadership</li><li>Board-ready transformation strategy</li><li>Straight answers on replace-or-fix, partners and spend</li></ul>
+        <p>A senior advisor to the CEO, CIO and leadership team: a monthly cadence, board-ready strategy, and straight answers on replace-or-fix, partners and spend.</p>
         <div class="foot">For leaders who want judgement on tap, not a programme.</div>
       </article>
-      <article class="offer">
-        <div class="tile"><svg><use href="#i-refit"/></svg></div>
+      <article class="offer compact">
         <span class="step">Lead the change</span>
         <h3>Stemson Refit</h3>
         <div class="what">Transformation leadership</div>
-        <p>Senior, hands-on leadership that lands the change: operating model, adoption, and the partners who support them.</p>
-        <ul><li>Interim and fractional transformation leadership</li><li>Adoption, ownership and an operating model that lasts</li><li>Partner reset: in shape, delivering value, or replaced</li></ul>
+        <p>Senior, hands-on leadership that lands the change: interim and fractional leadership, adoption and ownership, and a partner reset where it's needed.</p>
         <div class="foot">We stay until it sticks, then hand it back.</div>
       </article>
     </div>
@@ -580,7 +602,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <div><div class="eyebrow">Why Stemson</div><h2 style="margin-top:16px">We've sat in the chair.</h2></div>
-      <p>The big firms bring frameworks and junior teams. Boutique advisors bring opinions and leave. We bring senior judgement and the practical experience to land it.</p>
+      <p>The big firms bring frameworks and junior teams. Boutique advisors bring opinions and leave. We bring senior judgement and the practical experience to land it. And we lead and advise: we don't compete for the build.</p>
     </div>
     <div class="pillars reveal">
       <div class="pillar"><div class="n">i.</div><h3>We've sat in the chair</h3><p>We've owned these programmes, carried the risk and answered to the board for the results. Our advice comes from doing the job, not studying it.</p></div>
@@ -594,39 +616,6 @@
       <div class="compare-row" role="row"><div role="cell">Boutique advisors</div><div role="cell">A sharp opinion, then a handover</div><div role="cell">An opinion we'll stay and deliver</div></div>
       <div class="compare-row" role="row"><div role="cell">Your platform partner</div><div role="cell">Advice shaped by the next statement of work</div><div role="cell">Independent advice that's on your side</div></div>
       <div class="compare-row" role="row"><div role="cell">Doing nothing</div><div role="cell">Costs rise, adoption stalls, the replace debate gets louder</div><div role="cell">An evidence-based answer in under two weeks</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ NAME STORY ============ -->
-<section class="story" id="story">
-  <div class="wrap story-grid">
-    <div class="reveal">
-      <div class="eyebrow">Why we're called Stemson</div>
-      <h2 style="margin-top:16px">Built to take the impact.</h2>
-      <p>A stemson is the hidden timber inside a ship's stem, the leading edge of the bow. You never see it, but it's what lets the ship meet the sea head-on.</p>
-      <p>That's our job. We strengthen the leading edge: the organisations and teams that meet change first, so they can take the impact and keep moving.</p>
-    </div>
-    <div class="reveal">
-      <div class="plan" aria-hidden="true">
-        <svg viewBox="0 0 520 360" fill="none">
-          <g stroke="#14213D" stroke-opacity=".12">
-            <line x1="20" y1="300" x2="500" y2="300"/><line x1="20" y1="240" x2="500" y2="240" stroke-dasharray="3 5"/><line x1="20" y1="180" x2="500" y2="180" stroke-dasharray="3 5"/><line x1="20" y1="120" x2="500" y2="120" stroke-dasharray="3 5"/><line x1="20" y1="60" x2="500" y2="60" stroke-dasharray="3 5"/>
-            <line x1="120" y1="30" x2="120" y2="330"/><line x1="220" y1="30" x2="220" y2="330"/><line x1="320" y1="30" x2="320" y2="330"/>
-          </g>
-          <path d="M30 40H360" stroke="#14213D" stroke-opacity=".5"/>
-          <path d="M30 316H300" stroke="#14213D" stroke-opacity=".5" stroke-width="2"/>
-          <path d="M300 316C360 296 424 196 452 40" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
-          <path d="M280 300C334 276 386 186 410 48" stroke="#B08D57" stroke-width="3.5" stroke-linecap="round"/>
-          <path d="M60 316C62 230 70 130 84 40M130 316C134 230 146 130 166 40M200 316C206 236 222 136 248 40" stroke="#14213D" stroke-opacity=".35"/>
-          <g font-family="Inter, sans-serif" font-size="11" letter-spacing="1.8">
-            <text x="458" y="36" fill="#14213D">STEM</text>
-            <text x="330" y="168" fill="#8a6a3a">STEMSON</text>
-          </g>
-          <path d="M392 160L404 150" stroke="#8a6a3a"/>
-        </svg>
-        <div class="caption"><span>BOW PROFILE · SHEER PLAN</span><span>THE STRENGTH YOU DON'T SEE</span></div>
-      </div>
     </div>
   </div>
 </section>
@@ -699,36 +688,6 @@
   </div>
 </section>
 
-<!-- ============ PARTNERS ============ -->
-<section class="partners" id="partners">
-  <div class="wrap">
-    <div class="reveal" style="max-width:760px">
-      <div class="eyebrow">For partners</div>
-      <h2 style="margin:16px 0 20px">Better outcomes for the clients we share.</h2>
-      <p class="lead">We lead and advise. We don't compete for the build. When a platform is stuck, everyone around it loses, and we're often the fastest way to get it moving again.</p>
-    </div>
-    <div class="partner-grid reveal">
-      <div class="partner"><h4>Implementation partners</h4><p>An independent reset that gets a stalled programme back on track and the relationship back to delivering value.</p></div>
-      <div class="partner"><h4>Complementary boutiques</h4><p>Specialists we bring in, and who bring us in, when the client needs both.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ INSIGHTS ============ -->
-<section id="insights">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div><div class="eyebrow">Thinking</div><h2 style="margin-top:16px">Notes from the leading edge.</h2></div>
-      <p>Plain-spoken points of view on why transformations stall, how to land them, and what the C-suite can do about it.</p>
-    </div>
-    <div class="insights-grid reveal">
-      <article class="article"><div class="meta"><span>Replace or fix</span><span class="soon">Coming soon</span></div><h3>Should we replace it? Usually not.</h3><p>Why the replace-or-fix debate is usually the wrong question, and the three questions to ask instead.</p></article>
-      <article class="article"><div class="meta"><span>Adoption</span><span class="soon">Coming soon</span></div><h3>Go-live is the start, not the finish.</h3><p>Why the value arrives after the programme closes, and who should own it when it does.</p></article>
-      <article class="article"><div class="meta"><span>Leading change</span><span class="soon">Coming soon</span></div><h3>Who actually owns the outcome?</h3><p>The single most predictive question in a transformation health check, and what a good answer sounds like.</p></article>
-    </div>
-  </div>
-</section>
-
 <!-- ============ CONTACT ============ -->
 <section class="contact" id="contact">
   <svg class="bg-art" viewBox="0 0 520 360" fill="none" aria-hidden="true">
@@ -757,8 +716,8 @@
         <div class="tagline">We've sat in the chair.</div>
       </div>
       <div class="foot-links">
-        <ul><h5>Stemson</h5><li><a href="#approach">Approach</a></li><li><a href="#offers">How we help</a></li><li><a href="#why">Why Stemson</a></li><li><a href="#story">Our name</a></li></ul>
-        <ul><h5>Connect</h5><li><a href="#partners">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="#insights">Thinking</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+        <ul><h5>Stemson</h5><li><a href="#approach">Approach</a></li><li><a href="#offers">How we help</a></li><li><a href="#why">Why Stemson</a></li><li><a href="about.html">Our name</a></li></ul>
+        <ul><h5>Connect</h5><li><a href="partners.html">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       </div>
     </div>
     <div class="legal"><span>© 2027 Stemson. [Registered company details]</span><span>EMEA · GCC</span></div>
