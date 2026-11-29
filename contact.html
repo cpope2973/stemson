@@ -455,6 +455,7 @@
         <input type="hidden" name="_subject" value="New enquiry from the Stemson website">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://cpope2973.github.io/stemson/contact.html#sent">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="field">
@@ -530,6 +531,7 @@
 <script>
   (function(){
     var form=document.getElementById('talkForm'); if(!form) return;
+    if(location.hash==='#sent'){form.hidden=true;document.getElementById('thanks').hidden=false;}
     var send=document.getElementById('talkSend'), err=document.getElementById('sendErr');
     function check(el){var ok=el.checkValidity()&&el.value.trim()!=='';el.closest('.field').classList.toggle('invalid',!ok);return ok}
     form.querySelectorAll('.field input,.field textarea').forEach(function(el){
@@ -552,7 +554,13 @@
           form.hidden=true; document.getElementById('thanks').hidden=false;
           document.getElementById('talk').scrollIntoView({behavior:'smooth'});
         })
-        .catch(function(){err.hidden=false; send.disabled=false; send.firstChild.nodeValue='Send it over ';});
+        .catch(function(e){
+          if(window.console) console.warn('Form send fell back to a standard submit:', e && e.message);
+          // Fall back to a normal form post. FormSubmit then shows its own page,
+          // which handles first-time activation or a spam check if it needs one.
+          try { HTMLFormElement.prototype.submit.call(form); }
+          catch(x){ err.hidden=false; send.disabled=false; send.firstChild.nodeValue='Send it over '; }
+        });
     });
   })();
 </script>
